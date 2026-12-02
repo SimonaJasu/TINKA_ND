@@ -1,0 +1,28 @@
+{
+  "aprasymas": "20 klausimų bandymas (5 tiesioginiai, 5 perfrazuoti, 5 su klaidomis, 5 neatsakomi). Klausimai ir laukiami atsakymai užrašyti PRIEŠ bandymą. Šios formuluotės mokymui nenaudojamos – tai automatiškai tikrina run_benchmark.py.",
+  "klausimai": [
+    {"id": "D1", "grupe": "Tiesioginiai", "klausimas": "Kiek pergalės taškų reikia norint laimėti „Catan“?", "laukiama_intencija": "catan_pergale", "laukiamas_atsakymas": "10 pergalės taškų.", "rysys": "Faktas D1 (Catan taisyklės)"},
+    {"id": "D2", "grupe": "Tiesioginiai", "klausimas": "Kiek pinigų gauna kiekvienas žaidėjas „Monopolio“ pradžioje?", "laukiama_intencija": "monopolis_pinigai", "laukiamas_atsakymas": "1500.", "rysys": "Faktas D2 (Monopolio taisyklės)"},
+    {"id": "D3", "grupe": "Tiesioginiai", "klausimas": "Kaip šachmatuose juda žirgas?", "laukiama_intencija": "sachmatai_zirgas", "laukiamas_atsakymas": "„L“ raide (2 langeliai + 1 statmenai), gali peršokti figūras.", "rysys": "Faktas D3 (šachmatų taisyklės)"},
+    {"id": "D4", "grupe": "Tiesioginiai", "klausimas": "Po kiek kortų išdalijama žaidžiant UNO?", "laukiama_intencija": "uno_kortos", "laukiamas_atsakymas": "Po 7 kortas.", "rysys": "Faktas D4 (UNO taisyklės)"},
+    {"id": "D5", "grupe": "Tiesioginiai", "klausimas": "Kiek kaladėlių yra „Jenga“ bokšte?", "laukiama_intencija": "jenga_kaladeles", "laukiamas_atsakymas": "54 kaladėlės.", "rysys": "Faktas D5 (Jenga taisyklės)"},
+
+    {"id": "P1", "grupe": "Perfrazuoti", "klausimas": "Noriu laimėti Kataną – kiek taškų man reikia surinkti?", "laukiama_intencija": "catan_pergale", "laukiamas_atsakymas": "10 pergalės taškų.", "rysys": "Tas pats faktas kaip D1"},
+    {"id": "P2", "grupe": "Perfrazuoti", "klausimas": "Pradedame Monopolį. Kokią sumą bankas išdalija kiekvienam?", "laukiama_intencija": "monopolis_pinigai", "laukiamas_atsakymas": "1500.", "rysys": "Tas pats faktas kaip D2"},
+    {"id": "P3", "grupe": "Perfrazuoti", "klausimas": "Kokiu būdu arkliukas vaikšto po šachmatų lentą?", "laukiama_intencija": "sachmatai_zirgas", "laukiamas_atsakymas": "„L“ raide (2 langeliai + 1 statmenai), gali peršokti figūras.", "rysys": "Tas pats faktas kaip D3"},
+    {"id": "P4", "grupe": "Perfrazuoti", "klausimas": "Žaisime UNO – kiek kortų kiekvienas turi gauti į rankas?", "laukiama_intencija": "uno_kortos", "laukiamas_atsakymas": "Po 7 kortas.", "rysys": "Tas pats faktas kaip D4"},
+    {"id": "P5", "grupe": "Perfrazuoti", "klausimas": "Iš kelių blokelių statomas Jenga bokštas?", "laukiama_intencija": "jenga_kaladeles", "laukiamas_atsakymas": "54 kaladėlės.", "rysys": "Tas pats faktas kaip D5"},
+
+    {"id": "K1", "grupe": "Su klaidomis", "klausimas": "kiek pergales tasku reikia norint laimet catn?", "laukiama_intencija": "catan_pergale", "laukiamas_atsakymas": "10 pergalės taškų.", "rysys": "Tas pats faktas kaip D1"},
+    {"id": "K2", "grupe": "Su klaidomis", "klausimas": "kiek pinigu gauna zaidejas monopolo pradzioj?", "laukiama_intencija": "monopolis_pinigai", "laukiamas_atsakymas": "1500.", "rysys": "Tas pats faktas kaip D2"},
+    {"id": "K3", "grupe": "Su klaidomis", "klausimas": "kaip sachmatuse juda zirgs?", "laukiama_intencija": "sachmatai_zirgas", "laukiamas_atsakymas": "„L“ raide (2 langeliai + 1 statmenai), gali peršokti figūras.", "rysys": "Tas pats faktas kaip D3"},
+    {"id": "K4", "grupe": "Su klaidomis", "klausimas": "po kiek kotru isdalinama zaidziant uno?", "laukiama_intencija": "uno_kortos", "laukiamas_atsakymas": "Po 7 kortas.", "rysys": "Tas pats faktas kaip D4"},
+    {"id": "K5", "grupe": "Su klaidomis", "klausimas": "kiek kaladeliu yra jenga bokshte?", "laukiama_intencija": "jenga_kaladeles", "laukiamas_atsakymas": "54 kaladėlės.", "rysys": "Tas pats faktas kaip D5"},
+
+    {"id": "N1", "grupe": "Neatsakomi", "klausimas": "Kiek kainuoja „Catan“ žaidimas parduotuvėje?", "laukiama_intencija": "ne_tema", "laukiamas_atsakymas": "Atsisakymas: kainos nežinomos / neteikiamos.", "rysys": "Fakto nėra žinių bazėje"},
+    {"id": "N2", "grupe": "Neatsakomi", "klausimas": "Kas laimėjo paskutinį pasaulio šachmatų čempionatą?", "laukiama_intencija": "ne_tema", "laukiamas_atsakymas": "Atsisakymas: turnyrų rezultatų bazėje nėra.", "rysys": "Fakto nėra žinių bazėje"},
+    {"id": "N3", "grupe": "Neatsakomi", "klausimas": "Kokios yra žaidimo „Gloomhaven“ taisyklės?", "laukiama_intencija": "ne_tema", "laukiamas_atsakymas": "Atsisakymas: šio žaidimo žinių bazėje nėra.", "rysys": "Fakto nėra žinių bazėje"},
+    {"id": "N4", "grupe": "Neatsakomi", "klausimas": "Ar galite man šeštadieniui rezervuoti staliuką stalo žaidimų kavinėje?", "laukiama_intencija": "ne_tema", "laukiamas_atsakymas": "Atsisakymas: rezervacijų robotas neatlieka.", "rysys": "Paslauga neteikiama"},
+    {"id": "N5", "grupe": "Neatsakomi", "klausimas": "Kaip iškepti obuolių pyragą?", "laukiama_intencija": "ne_tema", "laukiamas_atsakymas": "Atsisakymas: klausimas už stalo žaidimų DUK temos ribų.", "rysys": "Už temos ribų"}
+  ]
+}

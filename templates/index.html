@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stalo žaidimų DUK chatbotas</title>
+  <style>
+    :root {
+      --bg: #f3f1ea; --panel: #ffffff; --ink: #1f2a24; --muted: #6b756f;
+      --accent: #2f6b4f; --accent-ink: #ffffff; --bot: #eef3ef; --line: #dcd8cc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: flex; justify-content: center;
+      background: var(--bg); color: var(--ink);
+      font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main {
+      width: 100%; max-width: 720px; height: 100vh; display: flex;
+      flex-direction: column; padding: 20px 16px;
+    }
+    header h1 { margin: 0; font-size: 1.35rem; }
+    header p { margin: 4px 0 14px; color: var(--muted); font-size: .92rem; }
+    #chat {
+      flex: 1; overflow-y: auto; background: var(--panel); border: 1px solid var(--line);
+      border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .msg { max-width: 85%; padding: 10px 14px; border-radius: 14px; white-space: pre-wrap; }
+    .user { align-self: flex-end; background: var(--accent); color: var(--accent-ink); border-bottom-right-radius: 4px; }
+    .bot { align-self: flex-start; background: var(--bot); border-bottom-left-radius: 4px; }
+    .meta { display: block; margin-top: 6px; font-size: .75rem; color: var(--muted); }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+    .chips button {
+      border: 1px solid var(--line); background: var(--panel); color: var(--ink);
+      border-radius: 999px; padding: 6px 12px; font: inherit; font-size: .85rem; cursor: pointer;
+    }
+    .chips button:hover { border-color: var(--accent); }
+    form { display: flex; gap: 8px; }
+    input[type=text] {
+      flex: 1; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px;
+      font: inherit; background: var(--panel); color: var(--ink);
+    }
+    form button {
+      padding: 0 20px; border: 0; border-radius: 12px; background: var(--accent);
+      color: var(--accent-ink); font: inherit; font-weight: 600; cursor: pointer;
+    }
+    input:focus-visible, button:focus-visible { outline: 3px solid #9cc7b0; outline-offset: 1px; }
+    label.debug { display: block; margin-top: 10px; font-size: .85rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>🎲 Stalo žaidimų DUK chatbotas</h1>
+    <p>Intenciją nustato Decision Tree modelis. Klausk apie Catan, Monopolį, šachmatus, UNO ir kitus žaidimus.</p>
+  </header>
+
+  <div id="chat" aria-live="polite"></div>
+
+  <div class="chips" id="chips">
+    <button type="button">Kiek taškų reikia, kad laimėtum Catan?</button>
+    <button type="button">Kaip vaikšto žirgas šachmatuose?</button>
+    <button type="button">Kiek kortų dalinti žaidžiant UNO?</button>
+    <button type="button">Kiek kaladėlių turi Jenga?</button>
+    <button type="button">pagalba</button>
+  </div>
+
+  <form id="form" autocomplete="off">
+    <input type="text" id="input" placeholder="Parašyk klausimą…" aria-label="Klausimas" maxlength="500" autofocus>
+    <button type="submit">Siųsti</button>
+  </form>
+  <label class="debug"><input type="checkbox" id="debug"> Rodyti modelio detales (intencija, panašumas)</label>
+</main>
+
+<script>
+  const chat = document.getElementById("chat");
+  const input = document.getElementById("input");
+  const debug = document.getElementById("debug");
+
+  function add(text, who, meta) {
+    const div = document.createElement("div");
+    div.className = "msg " + who;
+    div.textContent = text;
+    if (meta) {
+      const small = document.createElement("span");
+      small.className = "meta";
+      small.textContent = meta;
+      div.appendChild(small);
+    }
+    chat.appendChild(div);
+    chat.scrollTop = chat.scrollHeight;
+  }
+
+  async function ask(question) {
+    if (!question.trim()) return;
+    add(question, "user");
+    input.value = "";
+    try {
+      const response = await fetch("/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ klausimas: question }),
+      });
+      const r = await response.json();
+      const meta = debug.checked
+        ? `medis: ${r.medzio_intencija} · panašumas: ${r.panasumas} (į ne_tema: ${r.panasumas_ne_tema}) · galutinė: ${r.intencija}`
+        : null;
+      add(r.atsakymas, "bot", meta);
+    } catch (error) {
+      add("Nepavyko susisiekti su serveriu.", "bot");
+    }
+  }
+
+  document.getElementById("form").addEventListener("submit", (event) => {
+    event.preventDefault();
+    ask(input.value);
+  });
+  document.getElementById("chips").addEventListener("click", (event) => {
+    if (event.target.tagName === "BUTTON") ask(event.target.textContent);
+  });
+
+  add("Labas! Esu stalo žaidimų DUK robotas. Paklausk manęs apie žaidimų taisykles arba parašyk „pagalba“.", "bot");
+</script>
+</body>
+</html>

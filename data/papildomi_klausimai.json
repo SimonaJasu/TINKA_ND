@@ -1,0 +1,18 @@
+{
+  "aprasymas": "Papildomi „sunkūs“ klausimai, parašyti PO benchmarko, ieškant sistemos silpnųjų vietų. Nenaudoti nei mokymui, nei nustatymams parinkti. Rezultatai aprašyti README skyriuje „Kada sistema suklysta“.",
+  "klausimai": [
+    {"klausimas": "Kiek kortų yra UNO kaladėje?", "intencija": "ne_tema"},
+    {"klausimas": "Kiek langelių turi šachmatų lenta?", "intencija": "ne_tema"},
+    {"klausimas": "Ar Monopolyje galima skolintis pinigų iš banko?", "intencija": "ne_tema"},
+    {"klausimas": "Kiek žaidėjų gali žaisti Dixit?", "intencija": "ne_tema"},
+    {"klausimas": "Kiek taškų duoda ilgiausias kelias Catan žaidime?", "intencija": "ne_tema"},
+    {"klausimas": "Ar žaidžiant Jengą galima naudoti abi rankas?", "intencija": "ne_tema"},
+    {"klausimas": "Kiek kaladėlių reikia ištraukti, kad laimėtum Jenga?", "intencija": "ne_tema"},
+    {"klausimas": "kiek tsk reik katane", "intencija": "catan_pergale"},
+    {"klausimas": "How many cards do you get in UNO?", "intencija": "uno_kortos"},
+    {"klausimas": "Kiek pinigų gauni už Startą?", "intencija": "monopolis_startas"},
+    {"klausimas": "Kaip juda žirgas?", "intencija": "sachmatai_zirgas"},
+    {"klausimas": "Ar Pandemic galima laimėti vienam?", "intencija": "pandemic_tikslas"},
+    {"klausimas": "šaškės kiek jų būna", "intencija": "saskes_kiekis"}
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "aprasymas": "Nematytos formuluotės modeliui tikrinti. Mokymui jos NENAUDOJAMOS. Pagal šį rinkinį (ne pagal benchmarką) parinkti modelio nustatymai.",
+  "klausimai": [
+    {"klausimas": "Kiek taškų turiu turėti, kad laimėčiau Catan?", "intencija": "catan_pergale"},
+    {"klausimas": "katanas kada baigiasi zaidimas", "intencija": "catan_pergale"},
+    {"klausimas": "Catan – kiek taškų iki pergalės?", "intencija": "catan_pergale"},
+
+    {"klausimas": "Ar Catan galima žaisti trise?", "intencija": "catan_zaidejai"},
+    {"klausimas": "Kiek zaideju reikia katanui?", "intencija": "catan_zaidejai"},
+    {"klausimas": "Kiek žmonių gali sėsti prie Catan lentos?", "intencija": "catan_zaidejai"},
+
+    {"klausimas": "Kiek pinigų išdalinama pradedant Monopolį?", "intencija": "monopolis_pinigai"},
+    {"klausimas": "monopolis kiek pinigu pradzioje", "intencija": "monopolis_pinigai"},
+    {"klausimas": "Kokią sumą gauna žaidėjas Monopolio žaidimo pradžioje?", "intencija": "monopolis_pinigai"},
+
+    {"klausimas": "Kiek gaunu pinigų, kai praeinu Startą?", "intencija": "monopolis_startas"},
+    {"klausimas": "monopolyje uz starta kiek duoda", "intencija": "monopolis_startas"},
+    {"klausimas": "Kiek moka bankas apėjus visą ratą Monopolyje?", "intencija": "monopolis_startas"},
+
+    {"klausimas": "Kaip žirgas juda šachmatų lentoje?", "intencija": "sachmatai_zirgas"},
+    {"klausimas": "kaip vaiksto zirgas", "intencija": "sachmatai_zirgas"},
+    {"klausimas": "Ar arklys šachmatuose gali peršokti figūrą?", "intencija": "sachmatai_zirgas"},
+
+    {"klausimas": "Kiek figūrų turiu šachmatų pradžioje?", "intencija": "sachmatai_figuros"},
+    {"klausimas": "kiek sachmatu figuru turi vienas zaidejas", "intencija": "sachmatai_figuros"},
+    {"klausimas": "Kelios figūros stovi ant šachmatų lentos pradžioje?", "intencija": "sachmatai_figuros"},
+
+    {"klausimas": "Kiek kortų išdalinama UNO pradžioje?", "intencija": "uno_kortos"},
+    {"klausimas": "uno kiek kortu gauna zaidejas", "intencija": "uno_kortos"},
+    {"klausimas": "Po kiek kortų dalinti žaidėjams UNO?", "intencija": "uno_kortos"},
+
+    {"klausimas": "Kiek vagonėlių gauna žaidėjas Ticket to Ride?", "intencija": "ticket_vagonai"},
+    {"klausimas": "ticket to ride kiek traukiniu turi kiekvienas", "intencija": "ticket_vagonai"},
+    {"klausimas": "Kiek vagonų turiu pasiimti pradėdamas Ticket to Ride?", "intencija": "ticket_vagonai"},
+
+    {"klausimas": "Kiek kaladėlių turi Jenga?", "intencija": "jenga_kaladeles"},
+    {"klausimas": "jenga kiek kaladeliu", "intencija": "jenga_kaladeles"},
+    {"klausimas": "Iš kiek blokų sudarytas Jenga bokštas?", "intencija": "jenga_kaladeles"},
+
+    {"klausimas": "Kiek taškų reikia Dixit pergalei?", "intencija": "dixit_taskai"},
+    {"klausimas": "dixit kada baigiasi", "intencija": "dixit_taskai"},
+    {"klausimas": "Iki kelių taškų žaidžiamas Dixit žaidimas?", "intencija": "dixit_taskai"},
+
+    {"klausimas": "Kiek šaškių turi žaidėjas pradžioje?", "intencija": "saskes_kiekis"},
+    {"klausimas": "kiek saskiu reikia", "intencija": "saskes_kiekis"},
+    {"klausimas": "Po kelias šaškes dedame ant lentos?", "intencija": "saskes_kiekis"},
+
+    {"klausimas": "Ar Pandemic žaidžiamas komandoje?", "intencija": "pandemic_tikslas"},
+    {"klausimas": "pandemic kaip laimeti", "intencija": "pandemic_tikslas"},
+    {"klausimas": "Kada žaidėjai laimi Pandemic?", "intencija": "pandemic_tikslas"},
+
+    {"klausimas": "Labas vakaras visiems", "intencija": "pasisveikinimas"},
+    {"klausimas": "Laba diena, robote", "intencija": "pasisveikinimas"},
+    {"klausimas": "iki pasimatymo, viso gero", "intencija": "atsisveikinimas"},
+    {"klausimas": "ate ate", "intencija": "atsisveikinimas"},
+    {"klausimas": "aciu tau", "intencija": "padeka"},
+    {"klausimas": "dėkui labai", "intencija": "padeka"},
+    {"klausimas": "Ką gali pasakyti?", "intencija": "pagalba"},
+    {"klausimas": "apie ka tu zinai", "intencija": "pagalba"},
+
+    {"klausimas": "Koks oras bus savaitgalį?", "intencija": "ne_tema"},
+    {"klausimas": "Kiek kainuoja Jenga?", "intencija": "ne_tema"},
+    {"klausimas": "Kur galima nusipirkti Ticket to Ride?", "intencija": "ne_tema"},
+    {"klausimas": "Kas sukūrė Dixit žaidimą?", "intencija": "ne_tema"},
+    {"klausimas": "Kaip žaisti Carcassonne?", "intencija": "ne_tema"},
+    {"klausimas": "Kokia Vokietijos sostinė?", "intencija": "ne_tema"},
+    {"klausimas": "Kaip šachmatuose juda bokštas?", "intencija": "ne_tema"},
+    {"klausimas": "Kada išrastas Monopolis?", "intencija": "ne_tema"},
+    {"klausimas": "Parašyk man eilėraštį", "intencija": "ne_tema"},
+    {"klausimas": "Kiek kainuoja duona?", "intencija": "ne_tema"},
+    {"klausimas": "Ar turite UNO kortų parduotuvėje?", "intencija": "ne_tema"},
+    {"klausimas": "Kiek įvarčių pelnė Messi?", "intencija": "ne_tema"},
+    {"klausimas": "Iki kelintos valandos dirbate?", "intencija": "ne_tema"},
+    {"klausimas": "qwertyuiop", "intencija": "ne_tema"}
+  ]
+}
